@@ -1,0 +1,22 @@
+name: Instalações das extensões
+
+on:
+  schedule:
+    - cron: "30 4 * * *"
+  workflow_dispatch:
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: .github/scripts/instalacoes.sh
+      - name: Commitar
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add profile/instalacoes.svg
+          git commit -m "chore: atualiza instalações das extensões" || exit 0
+          git push
