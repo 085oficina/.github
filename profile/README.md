@@ -4,6 +4,12 @@
 
 <p align="center">App, site e sistema. Do rabisco ao deploy.</p>
 
+<p align="center">
+  <a href="https://085oficina.com.br">085oficina.com.br</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://play.google.com/store/apps/dev?id=7820603556666644142">Nossos apps no Google Play</a>
+</p>
+
 <br>
 
 085 é o DDD de Fortaleza, e é daqui que a gente trabalha.
@@ -12,7 +18,7 @@ O nome oficina não é enfeite. O trabalho aqui é de bancada: a ideia chega cru
 
 ## Projetos
 
-<img src="card-tolembrado.png" width="100%" alt="Tô Lembrado: assistente no WhatsApp que transforma print, foto ou mensagem encaminhada em compromisso, lembrete ou conta pra pagar. App pra Android e iOS e site.">
+<a href="https://play.google.com/store/apps/details?id=br.com.tolembrado.app"><img src="card-tolembrado.png" width="100%" alt="Tô Lembrado: assistente no WhatsApp que transforma print, foto ou mensagem encaminhada em compromisso, lembrete ou conta pra pagar. App pra Android e iOS e site."></a>
 
 <sub>NestJS, PostgreSQL, Kotlin Multiplatform e Next.js, com 100% de cobertura de testes.</sub>
 
