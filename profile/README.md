@@ -30,7 +30,7 @@ O nome oficina não é enfeite. O trabalho aqui é de bancada: a ideia chega cru
 
 Ferramentas que a gente fez pro próprio dia a dia e abriu pra todo mundo. Todas com código aberto.
 
-<p><img src="instalacoes.svg" height="32" alt="Instalações somadas das extensões no VS Code Marketplace e no Open VSX"></p>
+<img src="instalacoes.png" width="100%" alt="Instalações somadas das extensões da 085, com quanto cada uma contribuiu, no VS Code Marketplace e no Open VSX">
 
 <p>
   <a href="https://github.com/085oficina/reflect-android"><img src="card-ext-reflect.png" width="49%" alt="Reflect: espelha e controla o celular Android e o simulador do iPhone numa aba do VS Code."></a>

@@ -12,11 +12,11 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - run: .github/scripts/instalacoes.sh
+      - run: python3 .github/scripts/instalacoes.py
       - name: Commitar
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add profile/instalacoes.svg
+          git add profile/instalacoes.png
           git commit -m "chore: atualiza instalações das extensões" || exit 0
           git push
