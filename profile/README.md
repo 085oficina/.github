@@ -18,6 +18,12 @@ O nome oficina não é enfeite. O trabalho aqui é de bancada: a ideia chega cru
 
 <br><br>
 
+<img src="card-evol.png" width="100%" alt="Evol: app de treino, nutrição e comunidade. O personal monta o treino, o nutrólogo monta o cardápio e o aluno acompanha tudo, com desafios em grupo, check-in com foto e ranking.">
+
+<sub>NestJS, Prisma, PostgreSQL e React Native (Expo), rodando em Kubernetes.</sub>
+
+<br><br>
+
 <img src="card-borapassear.png" width="100%" alt="Bora Passear: app que desenha o passeio do cachorro ou do gato pelo GPS, com tempo, passos, marcações de xixi, cocô e água e carteirinha de vacinas com lembrete.">
 
 <sub>React Native (Expo) e Laravel.</sub>
