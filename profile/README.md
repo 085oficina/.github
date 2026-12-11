@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="085.jpg" width="340" alt="Placa de PARE no mar de Fortaleza com o adesivo 085 Oficina de Software">
-</p>
+<img src="cabecalho.jpg" width="100%" alt="Placa de PARE no mar de Fortaleza, com o adesivo 085 Oficina de Software, os adesivos dos projetos e o navio Mara Hope ao fundo">
 
 <h1 align="center">085 Oficina de Software</h1>
 
