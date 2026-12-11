@@ -5,9 +5,8 @@
 <p align="center">App, site e sistema. Do rabisco ao deploy.</p>
 
 <p align="center">
-  <a href="https://085oficina.com.br">085oficina.com.br</a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://play.google.com/store/apps/dev?id=7820603556666644142">Nossos apps no Google Play</a>
+  <a href="https://085oficina.com.br"><img src="botao-site.svg" alt="085oficina.com.br" height="28"></a>
+  <a href="https://play.google.com/store/apps/dev?id=7820603556666644142"><img src="botao-play.svg" alt="Apps da 085 no Google Play" height="28"></a>
 </p>
 
 <br>
