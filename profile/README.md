@@ -14,31 +14,30 @@ O nome oficina não é enfeite. O trabalho aqui é de bancada: a ideia chega cru
 
 ## Projetos
 
-<img src="tolembrado.png" width="64" alt="Ícone do Tô Lembrado">
+<img src="card-tolembrado.png" width="100%" alt="Tô Lembrado: assistente no WhatsApp que transforma print, foto ou mensagem encaminhada em compromisso, lembrete ou conta pra pagar. App pra Android e iOS e site.">
 
-### Tô Lembrado
+<sub>NestJS, PostgreSQL, Kotlin Multiplatform e Next.js, com 100% de cobertura de testes.</sub>
 
-**Manda pra ele. Ele entende.**
+<br><br>
 
-Assistente no WhatsApp pra quem vive esquecendo das coisas. Você encaminha uma mensagem, um print, uma foto ou um PDF, e ele transforma isso em compromisso na agenda, lembrete, aviso de conta pra pagar, endereço pronto pro mapa, contato salvo ou rastreio de encomenda. Depois é só responder SIM, EDITAR ou NÃO.
+<img src="card-borapassear.png" width="100%" alt="Bora Passear: app que desenha o passeio do cachorro ou do gato pelo GPS, com tempo, passos, marcações de xixi, cocô e água e carteirinha de vacinas com lembrete.">
 
-Tudo o que você mandou fica organizado num lugar só, no app pra Android e iOS e no site.
+<sub>React Native (Expo) e Laravel.</sub>
 
-Feito com NestJS, PostgreSQL, Kotlin Multiplatform e Next.js, com 100% de cobertura de testes.
+<br><br>
 
-<br>
+## Extensões
 
-<img src="borapassear.png" width="64" alt="Ícone do Bora Passear">
+Ferramentas que a gente fez pro próprio dia a dia e abriu pra todo mundo. Código aberto, licença MIT.
 
-### Bora Passear
-
-**Cada passeio vira um mapa.**
-
-App de passeio pra cachorro e gato que usa só o celular. Ele desenha o caminho pelo GPS, conta o tempo e os passos, marca onde o pet fez xixi, cocô ou bebeu água e avisa quando o asfalto está quente demais pra sair. Também guarda a carteirinha de vacinas e remédios, com lembrete na véspera.
-
-No fim do passeio, gera um card com o trajeto pra mandar no Instagram ou no WhatsApp.
-
-Feito com React Native (Expo) e Laravel.
+<p>
+  <a href="https://github.com/085oficina/reflect-android"><img src="card-ext-reflect.png" width="49%" alt="Reflect: espelha e controla o celular Android e o simulador do iPhone numa aba do VS Code."></a>
+  <a href="https://github.com/085oficina/kit-dev-brasil"><img src="card-ext-kit.png" width="49%" alt="Kit Dev Brasil: gera e valida CPF, CNPJ, boleto e PIX de teste no VS Code, tudo offline."></a>
+</p>
+<p>
+  <a href="https://github.com/085oficina/midnight-pro"><img src="card-ext-caret.png" width="49%" alt="Caret Midnight: tema escuro pro VS Code, fundo quase preto e um azul pra destaque."></a>
+  <a href="https://github.com/085oficina/phpstorm-look"><img src="card-ext-phpstorm.png" width="49%" alt="PhpStorm Look: o VS Code com a cara e os atalhos do PhpStorm."></a>
+</p>
 
 <br>
 
