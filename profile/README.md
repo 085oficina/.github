@@ -41,6 +41,12 @@ O nome oficina não é enfeite. O trabalho aqui é de bancada: a ideia chega cru
 
 <br><br>
 
+<img src="card-glicare.png" width="100%" alt="Glicare: guia de bolso do Diabetes Mellitus com a Diretriz SBD 2025 em consulta rápida, com diagnóstico, metas, insulina, hipoglicemia e emergências, ferramentas de cálculo, sem internet e em 8 idiomas.">
+
+<sub>React Native (Expo) e Laravel, com 100% de cobertura de testes.</sub>
+
+<br><br>
+
 ## Extensões
 
 Ferramentas que a gente fez pro próprio dia a dia e abriu pra todo mundo. Todas com código aberto.
