@@ -47,6 +47,12 @@ O nome oficina não é enfeite. O trabalho aqui é de bancada: a ideia chega cru
 
 <br><br>
 
+<img src="card-espacomix.png" width="100%" alt="Espaço Mix: site do salão de festa no Montese, em Fortaleza. A pessoa escolhe a festa, a data e as mesas, vê o orçamento na hora e o pedido chega pronto no WhatsApp do salão.">
+
+<sub>Laravel 13 com Blade e API, feito pra aparecer no Google e nas respostas das IAs.</sub>
+
+<br><br>
+
 ## Extensões
 
 Ferramentas que a gente fez pro próprio dia a dia e abriu pra todo mundo. Todas com código aberto.
