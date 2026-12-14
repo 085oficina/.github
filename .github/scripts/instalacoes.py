@@ -15,6 +15,7 @@ EXTENSOES = [
     ("reflect-android", "Reflect", "#3D5AFE"),
     ("kit-dev-brasil", "Kit Dev Brasil", "#1F9D5C"),
     ("caret-midnight", "Caret Midnight", "#7AA2F7"),
+    ("phpstorm-look", "PhpStorm Look", "#B345F1"),
 ]
 RAIZ = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 SAIDA = os.path.join(RAIZ, "profile", "instalacoes.png")
