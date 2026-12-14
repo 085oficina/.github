@@ -35,6 +35,12 @@ O nome oficina não é enfeite. O trabalho aqui é de bancada: a ideia chega cru
 
 <br><br>
 
+<img src="card-inbec.png" width="100%" alt="Inbec Library: sistema da biblioteca da faculdade, com empréstimo, reserva com fila, multa e acervo digital pra equipe, e carteirinha digital e avisos no app pra alunos e professores.">
+
+<sub>NestJS, Prisma, PostgreSQL multi-tenant, Next.js e Kotlin Multiplatform.</sub>
+
+<br><br>
+
 ## Extensões
 
 Ferramentas que a gente fez pro próprio dia a dia e abriu pra todo mundo. Todas com código aberto.
