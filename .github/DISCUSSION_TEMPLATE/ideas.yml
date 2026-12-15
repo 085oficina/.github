@@ -1,0 +1,40 @@
+title: "Ideia: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Valeu por parar pra pensar com a gente. Ideia boa nasce de problema real, então conta primeiro o que te incomoda e depois como você resolveria.
+
+        Achou um bug com passo a passo pra reproduzir? Esse lugar é a issue no repositório da extensão.
+  - type: dropdown
+    id: extensao
+    attributes:
+      label: Pra qual extensão?
+      options:
+        - Reflect
+        - Kit Dev Brasil
+        - Caret Midnight
+        - PhpStorm Look
+        - Uma extensão que ainda não existe
+    validations:
+      required: true
+  - type: textarea
+    id: problema
+    attributes:
+      label: O que te incomoda hoje?
+      description: A situação do dia a dia em que a extensão não ajuda ou atrapalha.
+      placeholder: Toda vez que eu abro um projeto Laravel eu preciso...
+    validations:
+      required: true
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Como você imagina que deveria funcionar?
+      description: Pode ser um atalho, um comando, uma tela. Print ou rabisco ajuda muito.
+    validations:
+      required: true
+  - type: textarea
+    id: hoje
+    attributes:
+      label: Como você contorna isso hoje?
+      description: Outra extensão, script, ferramenta de fora. Opcional.

@@ -1,0 +1,30 @@
+title: "Meu setup: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Mostra como as extensões estão rodando aí. Print do tema, o fluxo com o Reflect espelhando o celular, o atalho do Kit Dev Brasil que salvou teu dia. Tudo vale.
+  - type: dropdown
+    id: extensao
+    attributes:
+      label: Quais extensões aparecem aqui?
+      multiple: true
+      options:
+        - Reflect
+        - Kit Dev Brasil
+        - Caret Midnight
+        - PhpStorm Look
+    validations:
+      required: true
+  - type: textarea
+    id: mostra
+    attributes:
+      label: Mostra aí
+      description: Arrasta o print ou o GIF pra cá e conta o que você está fazendo.
+    validations:
+      required: true
+  - type: input
+    id: stack
+    attributes:
+      label: Com que stack você trabalha?
+      placeholder: Laravel + Vue, React Native com Expo, Next.js...

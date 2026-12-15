@@ -1,0 +1,46 @@
+title: "Dúvida: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pergunta sem vergonha, aqui ninguém nasceu sabendo. Quanto mais contexto, mais rápido sai a resposta.
+
+        Quando a resposta resolver, marca ela como resposta pra ajudar quem chegar depois.
+  - type: dropdown
+    id: extensao
+    attributes:
+      label: Qual extensão?
+      options:
+        - Reflect
+        - Kit Dev Brasil
+        - Caret Midnight
+        - PhpStorm Look
+    validations:
+      required: true
+  - type: dropdown
+    id: sistema
+    attributes:
+      label: Sistema
+      options:
+        - macOS
+        - Windows
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: versoes
+    attributes:
+      label: Versão da extensão e do editor
+      description: "Na aba Extensions dá pra ver a versão da extensão. Vale VS Code, Cursor, VSCodium..."
+      placeholder: "PhpStorm Look 1.0.0, VS Code 1.150"
+  - type: textarea
+    id: pergunta
+    attributes:
+      label: Qual é a dúvida?
+    validations:
+      required: true
+  - type: textarea
+    id: tentou
+    attributes:
+      label: O que você já tentou?
+      description: Configuração que mexeu, comando que rodou, mensagem de erro. Print é bem-vindo.

@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://085oficina.com.br"><img src="botao-site.svg" alt="085oficina.com.br" height="28"></a>
   <a href="https://play.google.com/store/apps/dev?id=7820603556666644142"><img src="botao-play.svg" alt="Apps da 085 no Google Play" height="28"></a>
+  <a href="https://github.com/085oficina/.github/discussions"><img src="botao-discussions.svg" alt="Discussions da 085" height="28"></a>
 </p>
 
 <br>
@@ -67,6 +68,8 @@ Ferramentas que a gente fez pro próprio dia a dia e abriu pra todo mundo. Todas
   <a href="https://github.com/085oficina/midnight-pro"><img src="card-ext-caret.png" width="49%" alt="Caret Midnight: tema escuro pro VS Code, fundo quase preto e um azul pra destaque."></a>
   <a href="https://github.com/085oficina/phpstorm-look"><img src="card-ext-phpstorm.png" width="49%" alt="PhpStorm Look: o VS Code com a cara e os atalhos do PhpStorm."></a>
 </p>
+
+Usa alguma delas? Chega nas [Discussions](https://github.com/085oficina/.github/discussions): ideia pra próxima versão, dúvida de configuração ou print do teu setup. Bug com passo a passo vai na issue do repositório da extensão.
 
 <br>
 
