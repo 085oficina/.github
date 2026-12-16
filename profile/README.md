@@ -8,6 +8,7 @@
   <a href="https://085oficina.com.br"><img src="botao-site.svg" alt="085oficina.com.br" height="28"></a>
   <a href="https://play.google.com/store/apps/dev?id=7820603556666644142"><img src="botao-play.svg" alt="Apps da 085 no Google Play" height="28"></a>
   <a href="https://github.com/orgs/085oficina/discussions"><img src="botao-discussions.svg" alt="Discussions da 085" height="28"></a>
+  <a href="https://www.linkedin.com/company/085oficina"><img src="botao-linkedin.svg" alt="085 Oficina de Software no LinkedIn" height="28"></a>
 </p>
 
 <br>
