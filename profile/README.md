@@ -43,12 +43,6 @@ O nome oficina não é enfeite. O trabalho aqui é de bancada: a ideia chega cru
 
 <br><br>
 
-<img src="card-glicare.png" width="100%" alt="Glicare: guia de bolso do Diabetes Mellitus com a Diretriz SBD 2025 em consulta rápida, com diagnóstico, metas, insulina, hipoglicemia e emergências, ferramentas de cálculo, sem internet e em 8 idiomas.">
-
-<sub>React Native (Expo) e Laravel, com 100% de cobertura de testes.</sub>
-
-<br><br>
-
 <img src="card-espacomix.png" width="100%" alt="Espaço Mix: site do salão de festa no Montese, em Fortaleza. A pessoa escolhe a festa, a data e as mesas, vê o orçamento na hora e o pedido chega pronto no WhatsApp do salão.">
 
 <sub>Laravel 13 com Blade e API, feito pra aparecer no Google e nas respostas das IAs.</sub>
